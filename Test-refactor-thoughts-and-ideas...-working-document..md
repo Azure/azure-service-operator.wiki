@@ -53,6 +53,7 @@ Some thoughts and ideas on test refactor:
 6. Dependency injection. 
 
     Do we need some kind of DI framework (e.g. [https://github.com/google/wire]() ) to wire up the dependencies (specifically create and configure the resource managers and provide them to the controllers)? 
+    
     Or will this be simple enough to do by hand?
 
 7. Implementation strategy / roadmap.
