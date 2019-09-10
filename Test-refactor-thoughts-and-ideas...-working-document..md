@@ -42,10 +42,13 @@ Some thoughts and ideas on test refactor:
     * Mock the resource managers in the unit tests as and when needed, probably via a mocking framework
       Advantages: 
       - Provide the implementations required in the test case itself.
-      - Can verify the service mananger interactions explicitly.
+      - Can verify the service mananger interactions explicitly. 
       Disadvantages:
       - Frameworky. Can be fiddly.
       - Will not support shared remote state scenario.
+      Libraries - alternatives:
+      [https://github.com/golang/mock]()
+      [https://github.com/stretchr/testify]()
     * Create a mock (or maybe the right name is a stub) service that provides implementations of the resource managers.
       * If remoting is needed, can expose an http service, but that might be overkill, something like [https://golang.org/pkg/net/rpc/]() might be suitable.
       * A bit of extra work. An additional executable service.
