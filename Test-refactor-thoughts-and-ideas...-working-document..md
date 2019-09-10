@@ -34,9 +34,9 @@ Some thoughts and ideas on test refactor:
 
     Considerations/comments:
     * Will this speed up things sufficiently so we can do full setup and teardown in individual test cases, or will we still want common setup and teardown (e.g. create a resource manager)?
-    * With the tests running in parallel the tests run in separate memory space. So there has to be some kind of remote support.
+    * With the tests running in parallel the tests run in separate memory space. So there has to be some kind of remote support. Unless we can speed things up enough to no longer need parallel controller tests.
     * Do we want/need to verify the interactions with the resource manager in the unit tests? Or do we just verify the state of the services?
-    * Do we need to be able to support the webhook scenario? In this case, the webhook may need to have the same idea of azure service state as the controller. Again some kind of remote service with shared state is required for this.
+    * Do we need to be able to support the webhook scenario (even though we are removing them)? In this case, the webhook may need to have the same idea of azure service state as the controller. Again some kind of remote service with shared state is required for this.
 
     Alternatives:
     * Mock the resource managers in the unit tests as and when needed, probably via a mocking framework
