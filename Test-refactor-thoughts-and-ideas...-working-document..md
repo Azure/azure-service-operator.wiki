@@ -49,16 +49,16 @@ Some thoughts and ideas on test refactor:
       - Will not support shared remote state scenario.
 
       Libraries - alternatives to consider:
-      - [https://github.com/golang/mock]()
-      - [https://github.com/stretchr/testify]()
+      - [https://github.com/golang/mock](https://github.com/golang/mock)
+      - [https://github.com/stretchr/testify](https://github.com/stretchr/testify)
 
     * Create a mock (or maybe the right name is a stub) service that provides implementations of the resource managers.
-      * If remoting is needed, can expose an http service, but that might be overkill, something like [https://golang.org/pkg/net/rpc/]() might be suitable.
+      * If remoting is needed, can expose an http service, but that might be overkill, something like [https://golang.org/pkg/net/rpc/](https://golang.org/pkg/net/rpc/) might be suitable.
       * A bit of extra work. An additional executable service.
 
 6. Dependency injection. 
 
-    Do we need some kind of DI framework (e.g. [https://github.com/google/wire]() ) to wire up the dependencies (specifically create and configure the resource managers and provide them to the controllers)? 
+    Do we need some kind of DI framework (e.g. [https://github.com/google/wire](https://github.com/google/wire) ) to wire up the dependencies (specifically create and configure the resource managers and provide them to the controllers)? 
     
     Or will this be simple enough to do by hand?
 
