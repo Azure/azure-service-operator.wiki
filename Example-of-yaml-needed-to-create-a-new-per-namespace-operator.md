@@ -1,3 +1,5 @@
+(This isn't intended for use as documentation, I'm just keeping note of the YAML so I can find it later.)
+
 Once the [target-namespaces PR](https://github.com/Azure/azure-service-operator/pull/1559) is landed, you will be able to deploy multiple instances of the operator watching different sets of namespaces, using different credentials to reconcile them with Azure.
 
 This is some example YAML I've used to set up an additional operator instance (in altoperator-system). (It's pointing at a specific image in my dev container registry, so it will need to be adapted for other people - probably to use the released image.)
